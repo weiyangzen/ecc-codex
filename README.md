@@ -8,7 +8,7 @@ Original project: **ECC** by **Affaan Mustafa** and contributors.
 
 - Upstream repository: <https://github.com/affaan-m/ECC>
 - Upstream homepage: <https://ecc.tools>
-- Upstream license: MIT, preserved in this repository
+- License: **MIT + No Claude (`MITNC-1.0`, `LicenseRef-MITNC-1.0`)** — see [`LICENSE`](LICENSE) (upstream copyright `Affaan Mustafa` preserved; Anthropic/Claude excluded)
 - Migration target: OpenAI Codex local skills/config/plugin usage
 
 This repository keeps the upstream directory tree as intact as possible and adds only Codex migration, installation, and validation files needed for local Codex use.
