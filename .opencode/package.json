@@ -44,7 +44,7 @@
     "automation"
   ],
   "author": "affaan-m",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/affaan-m/ECC.git"

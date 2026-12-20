@@ -31,7 +31,7 @@
     "name": "Affaan Mustafa",
     "url": "https://x.com/affaanmustafa"
   },
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/affaan-m/ECC.git"
@@ -42,7 +42,6 @@
   },
   "files": [
     ".agents/",
-    ".claude-plugin/",
     ".codex/",
     ".codex-plugin/",
     ".cursor/",
@@ -128,7 +127,6 @@
     "skills/blueprint/",
     "skills/brand-voice/",
     "skills/carrier-relationship-management/",
-    "skills/claude-devfleet/",
     "skills/cisco-ios-patterns/",
     "skills/clickhouse-io/",
     "skills/code-tour/",
